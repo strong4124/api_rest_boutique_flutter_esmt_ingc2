@@ -52,12 +52,12 @@ thickness: 2,
                (predicate) => false);
             },
           ),
-          Divider(
+         /* Divider(
 color : Theme.of(context).colorScheme.tertiary,
 thickness: 2,
-          ),
+          ),*/
 
-          ListTile(
+         /* ListTile(
             leading: Icon(Icons.person),
             title: Text('Detail profil'),
             onTap: () {
@@ -65,7 +65,7 @@ thickness: 2,
                Navigator.restorablePushNamedAndRemoveUntil(context, "/page-profil",
                (predicate) => false);
             },
-          ),
+          ),*/
 
           Divider(
 color : Theme.of(context).colorScheme.tertiary,
